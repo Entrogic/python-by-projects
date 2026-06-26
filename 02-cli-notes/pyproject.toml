@@ -1,0 +1,6 @@
+[project]
+name = "cli-notes"
+version = "0.1.0"
+description = "A CLI note-taking application"
+requires-python = ">=3.13"
+dependencies = []
